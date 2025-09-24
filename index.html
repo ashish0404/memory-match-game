@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="game-header">
+            <h1>🧠 Memory Match Game</h1>
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="label">Moves:</span>
+                    <span id="moves-count">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Time:</span>
+                    <span id="timer">0:00</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Pairs:</span>
+                    <span id="pairs-count">0/8</span>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="game-board" id="game-board">
+                <!-- Cards will be dynamically generated -->
+            </div>
+            
+            <div class="game-controls">
+                <button id="restart-btn" class="restart-btn">🔄 New Game</button>
+            </div>
+        </main>
+
+        <div class="victory-modal" id="victory-modal">
+            <div class="modal-content">
+                <h2>🎉 Congratulations!</h2>
+                <p>You completed the game!</p>
+                <div class="final-stats">
+                    <p>Moves: <span id="final-moves"></span></p>
+                    <p>Time: <span id="final-time"></span></p>
+                </div>
+                <button id="play-again-btn" class="play-again-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
